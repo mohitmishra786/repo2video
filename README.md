@@ -10,7 +10,13 @@ Paste any GitHub URL → Get a 1080p narrated code walkthrough video in minutes.
 
 ## Demo
 
-*A demo video is coming soon. In the meantime, you can generate one yourself by running the tool on its own repository.*
+The landing page is live at <https://mohitmishra786.github.io/repo2video/>. It links the install steps below. Generate a walkthrough of this repo with:
+
+```bash
+python test_real_repository.py https://github.com/mohitmishra786/repo2video
+```
+
+Narration uses gTTS when `ELEVENLABS_API_KEY` is unset. Storyboards use the rule-based planner when `GROQ_API_KEY` is unset.
 
 ## Features
 
